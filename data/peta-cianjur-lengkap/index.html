@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peta Administrasi dan Persebaran Kabupaten Cianjur</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="style.css"></head>
+<body><header><div><p class="eyebrow">SISTEM INFORMASI GEOGRAFIS</p><h1>PETA ADMINISTRASI DAN PERSEBARAN WILAYAH</h1><p>KABUPATEN CIANJUR · JAWA BARAT</p></div></header>
+<div class="layout"><aside>
+<section><h2>Lapisan peta</h2>
+<label><input type="checkbox" id="admin" checked> Batas administrasi kecamatan</label>
+<label><input type="checkbox" id="density" checked> Kepadatan penduduk (choropleth)</label>
+<label><input type="checkbox" id="rth"> Ruang terbuka hijau</label>
+<label><input type="checkbox" id="campus"> Perguruan tinggi</label>
+<label><input type="checkbox" id="mountains"> Gunung</label></section>
+<section><h2>Pencarian</h2><input id="search" placeholder="Nama kecamatan / lokasi"><button id="find">Cari lokasi</button></section>
+<section><h2>Informasi wilayah</h2><div id="info">Klik poligon kecamatan atau marker untuk melihat informasi.</div></section>
+<section><h2>Legenda kepadatan</h2><div class="legend"><i style="background:#ffffcc"></i> ≤ 500 jiwa/km²</div><div class="legend"><i style="background:#a1dab4"></i> 501–1.000</div><div class="legend"><i style="background:#41b6c4"></i> 1.001–2.000</div><div class="legend"><i style="background:#2c7fb8"></i> 2.001–3.000</div><div class="legend"><i style="background:#253494"></i> &gt; 3.000</div></section>
+<section class="source"><b>Sumber statistik</b><p>BPS Kabupaten Cianjur, Statistik Daerah Kabupaten Cianjur 2025. Angka kependudukan dan kepadatan disajikan menurut kecamatan.</p><p id="dataStatus">Memuat statistik...</p></section></aside>
+<main><div id="map"></div><div class="notice"><b>Catatan akurasi:</b> Batas dan titik lokasi hanya boleh ditampilkan setelah GeoJSON tervalidasi. File titik saat ini kosong; website tidak akan mengarang lokasi.</div></main></div>
+<footer>Basemap © OpenStreetMap · Peta tematik Leaflet.js · Sistem koordinat GeoJSON: WGS84 / EPSG:4326</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="script.js"></script></body></html>
