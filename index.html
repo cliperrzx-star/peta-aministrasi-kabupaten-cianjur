@@ -1,1 +1,40 @@
-
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Peta Kabupaten Cianjur</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Peta Administrasi dan Persebaran Kabupaten Cianjur</h1>
+    <p>Jawa Barat · Peta interaktif berbasis data geospasial</p>
+  </header>
+  <main>
+    <aside>
+      <h2>Lapisan peta</h2>
+      <label><input type="checkbox" id="adminToggle" checked> Batas kecamatan</label>
+      <label><input type="checkbox" id="densityToggle" checked> Kepadatan penduduk</label>
+      <label><input type="checkbox" id="rthToggle"> Ruang terbuka hijau (RTH)</label>
+      <label><input type="checkbox" id="campusToggle"> Universitas/perguruan tinggi</label>
+      <label><input type="checkbox" id="mountainToggle"> Gunung</label>
+      <hr>
+      <h2>Cari kecamatan</h2>
+      <input id="searchBox" type="search" placeholder="Ketik nama kecamatan...">
+      <button id="searchButton">Cari</button>
+      <p id="status" role="status">Memuat data peta...</p>
+      <div class="note">
+        <b>Catatan data</b>
+        <p>Lapisan hanya akan menampilkan data yang tersedia dan tervalidasi. Jangan mengisi koordinat atau batas wilayah berdasarkan perkiraan.</p>
+      </div>
+      <div id="legend"></div>
+    </aside>
+    <section id="map" aria-label="Peta interaktif Kabupaten Cianjur"></section>
+  </main>
+  <footer>Data kependudukan: BPS Kabupaten Cianjur. Batas administrasi: gunakan data geospasial resmi BIG/Pemkab.</footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
